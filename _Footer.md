@@ -1,1 +1,1 @@
-The Disc Image Chef © 2011-2018 Natalia Portillo
+Aaru © 2011-2021 Natalia Portillo
