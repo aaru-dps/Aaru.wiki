@@ -6,7 +6,7 @@ Aaru is a tool designed to handle different media dump formats (also called disc
 * [[Configure-Aaru-statistics|Set which information will Aaru send to you]]
 * [[List-supported-formats|Get a list of all formats supported]]
 * [[List-supported-encodings|Get a list of all supported character set encodings]]
-* [[List-options|Lists all options supported by read-only filesystems and writable media images]]
+* [[List-namespaces|Lists all namespaces supported by read-only filesystems.]]
 * [[Show-information-about-the-partitions-and-filesystems-in-a-media-dump|Show information about the partitions and filesystems in a media dump|]]
 * [[Getting-hashes-and-checksums-from-a-media-dump|Get checksums or hashes from a dump]]
 * [[Comparing-two-media-dumps|Compare two media dumps]]
