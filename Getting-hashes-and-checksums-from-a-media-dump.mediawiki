@@ -4,6 +4,9 @@ This operation will calculate the checksums for the media represented by a media
 ==Command usage==
 <code>Aaru image checksum [options] <image-path></code>
 
+==Arguments==
+<code><image-path></code> Media image path<br />
+
 ==Options==
 <code>-a, --adler32=[true/false]</code> calculates the Adler-32 checksum ''(default true)''<br />
 <code>--crc16=[true/false]</code> calculates the CRC16 checksum ''(default true)''<br />
