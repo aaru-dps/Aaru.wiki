@@ -4,6 +4,10 @@ This operating will convert a dump from one image format to another.
 ==Command usage==
 <code>Aaru image convert [options] <input-path> <output-path></code>
 
+==Arguments==
+<code><input-path></code> Input image path<br />
+<code><output-path>></code> Output image path<br />
+
 ==Options==
 <code>--cicm-xml, -x=<xml sidecar></code> take metadata from existing CICM XML sidecar<br />
 <code>--comments=<comments></code> image comments<br />
